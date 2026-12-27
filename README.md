@@ -10,6 +10,7 @@ I work at the intersection of business intelligence and machine learning researc
 |---|---|---|
 | [**NA-SSIFCM-MLW in Python**](https://github.com/atenaahmadi/na-ssifcm-mlw-python) | Semi-supervised intuitionistic fuzzy clustering with an adaptive feature-weighting extension, tested and benchmarked against simple baselines | NumPy, SciPy, scikit-learn |
 | [**Adaptive RAG for Short-form QA**](https://github.com/atenaahmadi/adaptive-rag-qa) | NLP course project on deciding when a language model should search the web before answering | Python, Groq, Tavily |
+| [**KD for Genomic Survival Analysis**](https://github.com/atenaahmadi/kd-survival-reanalysis) | Reproduction study of a knowledge distillation method for censored survival data, with baselines and an analysis of its limitations | PyTorch, scikit-survival, lifelines |
 
 ## Education
 
