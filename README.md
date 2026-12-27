@@ -32,9 +32,11 @@ I work at the intersection of business intelligence and machine learning researc
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 
-## Featured project
+## Featured projects
 
 **[NA-SSIFCM-MLW in Python](https://github.com/atenaahmadi/na-ssifcm-mlw-python)**: semi-supervised intuitionistic fuzzy clustering with an adaptive feature-weighting extension, tested and benchmarked against simple baselines.
+
+**[Adaptive RAG for Short-form QA](https://github.com/atenaahmadi/adaptive-rag-qa)**: a two-person NLP course project on deciding when a language model should search the web before answering.
 
 ## Connect
 
